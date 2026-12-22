@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Marcell",
-  description: "Página pessoal de Marcell",
+  title: "TabNews | Em construção",
+  description: "Estamos reconstruindo o TabNews.",
 };
 
 export default function RootLayout({
